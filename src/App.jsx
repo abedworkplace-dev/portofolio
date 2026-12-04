@@ -745,7 +745,7 @@ function App() {
                   {/* Poste 1 : Développeur Web Junior (Actuel) */}
                   <div className="timeline-node">
                     <div className="node-marker">
-                      <span className="marker-dot active-dot"></span>
+                      <span className="marker-dot"></span>
                       <span className="marker-line"></span>
                     </div>
                     <div className="node-body">
@@ -759,7 +759,7 @@ function App() {
                             onError={(e) => { e.currentTarget.style.display = 'none'; }}
                           /><span className="node-company">PAA</span>
                         </div>
-                        <span className="node-period active-period">Décembre 2025 - Actuel</span>
+                        <span className="node-period active-period">Décembre 2025 - Décembre 2026</span>
                       </div>
                       <h5 className="node-title">Développeur Web Junior</h5>
                       <ul className="node-tasks">
