@@ -266,7 +266,7 @@ function App() {
       status: "En cours de développement",
       description: "Développement Full Stack d'une boutique de montres avec une interface moderne, un back-office d'administration et une API REST connectée à une base de données MySQL pour la gestion des produits et des commandes.",
       stacks: ["React.js", "Redux", "CSS", "Axios", "Node.js", "Express.js", "MySQL"],
-      image: "/images/central-luxe.png",
+      image: "/images/01.png",
       link: "https://centrale-luxe.vercel.app/"
     }, {
       id: 5,
