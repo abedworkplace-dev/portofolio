@@ -759,7 +759,7 @@ function App() {
                             onError={(e) => { e.currentTarget.style.display = 'none'; }}
                           /><span className="node-company">PAA</span>
                         </div>
-                        <span className="node-period active-period">Décembre 2025 - Décembre 2026</span>
+                        <span className="node-period">Décembre 2025 - Décembre 2026</span>
                       </div>
                       <h5 className="node-title">Développeur Web Junior</h5>
                       <ul className="node-tasks">
