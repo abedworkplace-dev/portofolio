@@ -263,7 +263,7 @@ function App() {
       categoryLabel: "Boutique en ligne",
       role: "Développement Full Stack",
       year: "2026",
-      status: "En ligne",
+      status: "En cours de développement",
       description: "Développement Full Stack d'une boutique de montres avec une interface moderne, un back-office d'administration et une API REST connectée à une base de données MySQL pour la gestion des produits et des commandes.",
       stacks: ["React.js", "Redux", "CSS", "Axios", "Node.js", "Express.js", "MySQL"],
       image: "/images/central-luxe.png",
@@ -567,8 +567,8 @@ function App() {
                 </div>
 
                 <div className="social-medias">
-                  <a href=""><FaInstagram /></a>
-                  <a href="" className='linkedin'><FaLinkedin /></a>
+                  <a href="https://www.instagram.com/abeddev229/" target="_blank" rel="noopener noreferrer"><FaInstagram /></a>
+                  <a target='_blank' href="https://www.linkedin.com/in/abed-négo-kodjaou" className='linkedin'><FaLinkedin /></a>
                   <a href=""><FaFacebookF /></a>
                 </div>
               </div>
@@ -1246,7 +1246,10 @@ function App() {
             <div className="reseaux">
 
 
-              <a href=""><FaInstagram /></a><a href="" className='linkedin'><FaLinkedin /></a><a href=""><FaFacebookF /></a>
+
+              <a href="https://www.instagram.com/abeddev229/" target="_blank" rel="noopener noreferrer"><FaInstagram /></a>
+              <a target='_blank' href="https://www.linkedin.com/in/abed-négo-kodjaou" className='linkedin'><FaLinkedin /></a>
+              <a href=""><FaFacebookF /></a>
             </div>
           </div>
         </div>
