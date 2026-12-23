@@ -1012,7 +1012,7 @@ function App() {
                       <FiLayers />
                     </span>
                   </div>
-                  <span className="about-stat-label">12 Projets <br className='br-none' /> livrés</span>
+                  <span className="about-stat-label">+6 Projets <br className='br-none' /> livrés</span>
                 </div>
 
                 <div className="about-stat-item">
@@ -1021,7 +1021,7 @@ function App() {
                       <FiUsers />
                     </span>
                   </div>
-                  <span className="about-stat-label">10 Clients satisfaits</span>
+                  <span className="about-stat-label">4 Clients satisfaits</span>
                 </div>
 
                 <div className="about-stat-item">
@@ -1246,27 +1246,21 @@ function App() {
                 className={`tab-btn ${filter === "all" ? "active" : ""}`}
                 onClick={() => setFilter("all")}
               >
-
                 <span>Tous</span>
-
               </button>
               <button
                 type="button"
                 className={`tab-btn ${filter === "web" ? "active" : ""}`}
                 onClick={() => setFilter("web")}
               >
-
                 <span>Web</span>
-
               </button>
               <button
                 type="button"
                 className={`tab-btn ${filter === "mobile" ? "active" : ""}`}
                 onClick={() => setFilter("mobile")}
               >
-
                 <span>Mobile</span>
-
               </button>
             </div>
           </div>
@@ -1349,6 +1343,43 @@ function App() {
               <p>Aucun projet mobile publié pour le moment.</p>
             </div>
           )}
+
+          {/* Marquee confidentiel en une seule ligne */}
+          <div className="portfolio-nda-marquee" aria-label="Projets d'entreprise sous confidentialité">
+            <div className="portfolio-nda-track">
+              <div className="portfolio-nda-group">
+                <span className="portfolio-nda-item is-accent">
+                  <FaLock className="portfolio-nda-lock" aria-hidden="true" />
+                  Projets d’entreprise confidentiels
+                </span>
+                <span className="portfolio-nda-sep" aria-hidden="true">|</span>
+                <span className="portfolio-nda-item">Back-offices</span>
+                <span className="portfolio-nda-sep" aria-hidden="true">|</span>
+                <span className="portfolio-nda-item">Sites institutionnels</span>
+                <span className="portfolio-nda-sep" aria-hidden="true">|</span>
+                <span className="portfolio-nda-item">Sites événementiels</span>
+                <span className="portfolio-nda-sep" aria-hidden="true">|</span>
+                <span className="portfolio-nda-item">Non exposables publiquement par contrat</span>
+                <span className="portfolio-nda-sep" aria-hidden="true">|</span>
+              </div>
+
+              <div className="portfolio-nda-group" aria-hidden="true">
+                <span className="portfolio-nda-item is-accent">
+                  <FaLock className="portfolio-nda-lock" />
+                  Projets d’entreprise confidentiels
+                </span>
+                <span className="portfolio-nda-sep">|</span>
+                <span className="portfolio-nda-item">Back-offices</span>
+                <span className="portfolio-nda-sep">|</span>
+                <span className="portfolio-nda-item">Sites institutionnels</span>
+                <span className="portfolio-nda-sep">|</span>
+                <span className="portfolio-nda-item">Sites événementiels</span>
+                <span className="portfolio-nda-sep">|</span>
+                <span className="portfolio-nda-item">Non exposables publiquement par contrat</span>
+                <span className="portfolio-nda-sep">|</span>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
