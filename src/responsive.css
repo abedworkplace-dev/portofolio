@@ -44,6 +44,74 @@
 
 
 
+
+  /* TITRES & SERVICES (SLIDER ACTIF) */
+  .title,
+  .about-title {
+    font-size: 38px;
+    line-height: 38px;
+  }
+
+  .services {
+    padding: 85px 0 75px;
+  }
+
+  .services-swiper {
+    margin-top: 36px;
+  }
+
+  .service-card-clean h3 {
+    font-size: 21px;
+  }
+
+  .service-card-clean p {
+    font-size: 15px;
+    line-height: 24px;
+    margin-bottom: 22px;
+  }
+
+  .service-card-clean .btn-primary {
+    padding: 12px 22px;
+    font-size: 15px;
+  }
+
+
+
+  /* ABOUT */
+  .about-section {
+    padding: 85px 0 100px;
+  }
+
+  .about-grid {
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 52px;
+  }
+
+  .about-lead {
+    margin-bottom: 28px;
+  }
+
+  .about-stats-row {
+    gap: 18px;
+    margin-bottom: 30px;
+  }
+
+  .about-stat-label {
+    font-size: 16px;
+  }
+
+  /* PARCOURS */
+  .journey-cards-grid {
+    margin-top: 76px;
+    column-gap: 70px;
+    row-gap: 36px;
+  }
+
+  .pin-card-inner {
+    padding: 22px 22px 24px;
+  }
+
+
 }
 
 
@@ -88,6 +156,152 @@
         rgba(0, 0, 0, 0.45) 100%);
   }
 
+
+
+
+
+
+
+
+
+
+  .services {
+    padding: 75px 0 65px;
+  }
+
+  .services-pagination {
+    display: none;
+  }
+
+  .services-swiper {
+    margin-top: 34px;
+    overflow: visible;
+    cursor: default !important;
+    touch-action: pan-y;
+  }
+
+  .services-swiper .swiper-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 24px;
+    width: 100% !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .services-swiper .swiper-slide {
+    width: 100% !important;
+    margin-right: 0 !important;
+    height: auto !important;
+  }
+
+  .service-media {
+    margin-bottom: 18px;
+  }
+
+  .service-meta {
+    margin-bottom: 14px;
+  }
+
+
+
+
+
+
+
+
+  /* ABOUT */
+  .about-section {
+    padding: 70px 0 80px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 68px;
+  }
+
+  .about-visual {
+    justify-content: flex-start;
+    width: calc(100% - 170px);
+    max-width: 480px;
+    margin: 28px 0 10px;
+  }
+
+  .about-frame-img {
+    width: 104%;
+    height: 100%;
+    transform: translateY(0);
+  }
+
+  .frame-cursor-wrap {
+    top: calc(100% - 2px);
+    left: calc(100% - 8px);
+  }
+
+  .about-info,
+  .about-title,
+  .about-lead,
+  .about-actions {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .about-stats-row {
+    width: fit-content;
+    max-width: 100%;
+    grid-template-columns: repeat(3, 200px);
+    justify-content: start;
+    gap: 28px;
+    margin-bottom: 28px;
+  }
+
+  .about-stat-item {
+    padding-right: 0;
+  }
+
+  /* PARCOURS */
+  .journey-cards-grid {
+    margin-top: 64px;
+    column-gap: 48px;
+    row-gap: 32px;
+  }
+
+  .pin-card {
+    padding: 34px 12px 12px;
+    border-radius: 18px;
+  }
+
+  .pin-card-inner {
+    padding: 20px 18px 22px;
+  }
+
+  .pin-card-2 {
+    margin-top: 64px;
+  }
+
+  .pin-card-3 {
+    margin-top: -20px;
+  }
+
+  .pin-card-4 {
+    margin-top: 44px;
+  }
+
+  .pin-card-5 {
+    margin-top: -24px;
+  }
+
+  .pin-title {
+    font-size: 18px;
+  }
+
+  .pin-desc {
+    font-size: 15px;
+    line-height: 25px;
+  }
+
+
+
 }
 
 
@@ -116,6 +330,86 @@
   .hero-feature-divider {
     display: none;
   }
+
+
+
+
+
+
+  /* ABOUT */
+  .about-section {
+    padding: 60px 0 70px;
+  }
+
+  .about-grid {
+    gap: 62px;
+  }
+
+  .about-visual {
+    width: calc(100% - 155px);
+    max-width: 440px;
+    margin-top: 24px;
+  }
+
+  .about-stats-row {
+    gap: 16px;
+    margin-bottom: 28px;
+  }
+
+  .about-stat-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 17px;
+  }
+
+  .about-stat-label {
+    font-size: 15px;
+  }
+
+  /* PARCOURS (TIMELINE VERTICALE CONNECTÉE) */
+  .journey-cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 70%;
+    margin-top: 56px;
+    column-gap: 0;
+    row-gap: 28px;
+  }
+
+  .journey-cards-grid::before {
+    content: "";
+    position: absolute;
+    top: 24px;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 2px;
+    background: linear-gradient(to bottom,
+        rgba(206, 60, 19, 0.35),
+        rgba(206, 60, 19, 0.75));
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .journey-connectors {
+    display: none;
+  }
+
+  .pin-card-1,
+  .pin-card-2,
+  .pin-card-3,
+  .pin-card-4,
+  .pin-card-5 {
+    grid-column: auto;
+    grid-row: auto;
+    margin-top: 0;
+  }
+
+  .pin-card-inner {
+    padding: 20px 20px 22px;
+  }
+
+
+
 }
 
 
@@ -123,65 +417,6 @@
   .container {
     width: 95%;
   }
-
-  /*header nav {
-    padding: 12px 0;
-  }
-
-  header nav .logo-img {
-    height: 52px;
-  }
-
-
-
-  .hero {
-    padding: 48px 20px 20px;
-  }
-
-  .hero-title {
-    font-size: 32px;
-    margin-bottom: 14px;
-    text-align: center;
-  }
-
-  .hero-desc {
-    font-size: 20px;
-    line-height: 30px;
-    font-weight: 400;
-    text-align: center;
-  }
-
-  .hero-actions {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-  }
-
-  .hero-actions .btn-primary,
-  .hero-actions .btn-secondary {
-    width: 90%;
-  }
-
-
-
-  .hero-features {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 18px;
-    margin-top: 26px;
-    padding-top: 22px;
-  }
-
-  .hero-feature-item {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    gap: 8px;
-  }
-*/
 
 
 
@@ -208,10 +443,20 @@
 
   header nav {
     padding: 12px 0;
+    height: 38px;
+    /* Hauteur fixe : la navbar ne grandira plus */
   }
 
-  header nav .logo-img {
+  header nav .logo-dark {
+    height: 75px;
+    /* Logo qui apparaît au scroll */
+    width: auto;
+  }
+
+  header nav .logo-white {
     height: 40px;
+    /* Logo blanc par défaut sur le hero */
+    width: auto;
   }
 
   header:not(.scrolled):not(.menu-open) nav .logo-dark {
@@ -245,6 +490,7 @@
     font-size: 22px;
     line-height: 32px;
     text-align: center;
+    font-weight: 200;
   }
 
   .hero-actions {
@@ -256,9 +502,8 @@
   .hero-actions .btn-primary,
   .hero-actions .btn-secondary {
     width: 100%;
-    padding: 13px 18px;
-    font-size: 15px;
   }
+
 
   .hero-features {
     flex-direction: column;
@@ -267,7 +512,6 @@
     gap: 18px;
     margin-top: 26px;
     padding-top: 22px;
-    border-top: 1px solid rgba(255, 255, 255, 0.14);
   }
 
   .hero-feature-item {
@@ -278,20 +522,222 @@
     gap: 8px;
   }
 
-  .hero-feature-icon {
-    font-size: 26px;
+
+
+
+
+
+
+
+
+
+  /* TITRES & SERVICES (1 PAR LIGNE EN MOBILE) */
+  .title,
+  .about-title {
+    font-size: 30px;
+    line-height: 30px;
   }
 
-  .hero-feature-text h4 {
+  .services {
+    padding: 55px 0 50px;
+  }
+
+  .services-swiper {
+    margin-top: 26px;
+  }
+
+  .services-swiper .swiper-wrapper {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .service-media {
+    margin-bottom: 16px;
+  }
+
+  .service-meta {
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .service-num {
     font-size: 16px;
   }
 
-  .hero-feature-text p {
-    font-size: 13.5px;
+  .service-card-clean h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .service-card-clean p {
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 18px;
+  }
+
+  .service-card-clean .btn-primary {
+    width: 60%;
+    padding: 13px 18px;
+    font-size: 15px;
+  }
+
+
+
+
+
+
+
+
+  /* ABOUT */
+  .about-section {
+    padding: 50px 0 60px;
+  }
+
+  .about-grid {
+    gap: 54px;
+  }
+
+  .about-visual {
+    width: 95%;
+    max-width: 100%;
+    margin: 22px auto 30px;
+  }
+
+  .about-frame-inner {
+    top: -28px;
+  }
+
+  .about-frame-img {
+    width: 106%;
+    height: 100%;
+    transform: translateY(0);
+  }
+
+  .frame-cursor-wrap {
+    top: calc(100% - 4px);
+    left: 65%;
+    transform: translateX(-50%);
+  }
+
+  .frame-cursor-arrow {
+    width: 34px;
+    height: 34px;
+  }
+
+  .frame-cursor-label {
+    margin-left: 24px;
+    margin-top: -7px;
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+
+  .about-title {
+    margin-bottom: 16px;
+  }
+
+  .about-lead {
+    margin-bottom: 24px;
+  }
+
+  .about-stats-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 26px;
+  }
+
+  .br-none {
+    display: block;
+  }
+
+  .about-stat-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+  }
+
+  .about-stat-label {
+    font-size: 16px;
+    font-weight: 600;
+  }
+
+  .about-actions {
+    gap: 10px;
   }
 
   
 
+  /* PARCOURS (MOBILE) */
+  .journey-cards-grid {
+    margin-top: 46px;
+    row-gap: 24px;
+  }
 
+  .journey-cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+    margin-top: 46px;
+    row-gap: 24px;
+  }
 
+  .pin-card {
+    padding: 32px 10px 10px;
+    border-radius: 16px;
+  }
+
+  .pushpin {
+    top: 9px;
+    width: 20px;
+    height: 20px;
+  }
+
+  .pin-card-inner {
+    padding: 18px 16px 20px;
+    border-radius: 12px;
+  }
+
+  .pin-card-head {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .pin-num {
+    font-size: 19px;
+  }
+
+  .pin-company-badge {
+    padding: 6px 10px;
+  }
+
+  .pin-company-badge span {
+    font-size: 12px;
+  }
+
+  .pin-title {
+    font-size: 18px;
+  }
+
+  .pin-meta {
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+
+  .pin-desc {
+    font-size: 15px;
+    line-height: 24px;
+  }
+
+  .pin-card-finish .pin-desc {
+    margin-bottom: 18px;
+  }
+
+  .pin-finish-action {
+    gap: 10px;
+  }
+
+  .pin-finish-action .btn-primary,
+  .pin-finish-action .btn-secondary {
+    padding: 13px 18px;
+    font-size: 14.5px;
+  }
 }

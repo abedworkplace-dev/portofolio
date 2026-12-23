@@ -829,7 +829,7 @@ function App() {
                     link5.current?.scrollIntoView({ behavior: "smooth" });
                   }}
                 >
-                  Lancer un projet web
+                  Démarrer un projet web
                 </a>
               </article>
             </SwiperSlide>
@@ -1012,7 +1012,7 @@ function App() {
                       <FiLayers />
                     </span>
                   </div>
-                  <span className="about-stat-label">12 Projets livrés</span>
+                  <span className="about-stat-label">12 Projets <br className='br-none' /> livrés</span>
                 </div>
 
                 <div className="about-stat-item">
