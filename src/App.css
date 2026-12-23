@@ -1380,6 +1380,55 @@ header nav .links ul a:hover {
   font-weight: 500;
 }
 
+.portfolio-notch-body-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 14px;
+}
+
+.portfolio-notch-title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.35px;
+  color: #000000;
+  margin: 0;
+  min-width: 0;
+}
+
+.portfolio-notch-body-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+
+.portfolio-dev-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  background-color: #ce3c13;
+  color: #ffffff;
+  font-family: "Montserrat", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.portfolio-dev-icon {
+  font-size: 14px;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
 /* =========================================
    SECTION CONTACT - CARTE UNIFIÉE SPLIT
 ========================================= */

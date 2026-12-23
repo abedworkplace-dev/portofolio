@@ -33,7 +33,8 @@ import {
   FiLayers,
   FiUsers,
   FiCheckCircle,
-  FiPlus
+  FiPlus,
+  FiClock
 } from "react-icons/fi";
 
 import {
@@ -277,11 +278,11 @@ function App() {
       categoryLabel: "Plateforme Web",
       role: "Développement Full Stack",
       year: "2026",
-      status: "En production",
+      status: "En cours de développement",
       description: "Conception et développement d'une plateforme web moderne avec une interface fluide, une architecture structurée et des fonctionnalités adaptées aux besoins des utilisateurs.",
       stacks: ["React.js", "Node.js", "Express.js", "MySQL"],
       image: "/images/localia.webp",
-      link: "#" // <-- Pense à mettre le vrai lien de Localia ici
+      link: "https://localia-seven.vercel.app" // <-- Pense à mettre le vrai lien de Localia ici
     },
     {
       id: 3,
@@ -1322,10 +1323,20 @@ function App() {
                     >
                       <div className="portfolio-notch-body-head">
                         <h3 className="portfolio-notch-title">{project.title}</h3>
-                        <FiPlus
-                          className="portfolio-notch-chevron"
-                          aria-hidden="true"
-                        />
+
+                        <div className="portfolio-notch-body-actions">
+                          {project.status?.toLowerCase().includes("en cours") && (
+                            <span className="portfolio-dev-badge">
+                              <FiClock className="portfolio-dev-icon" aria-hidden="true" />
+                              <span>Projet en cours de développement</span>
+                            </span>
+                          )}
+
+                          <FiPlus
+                            className="portfolio-notch-chevron"
+                            aria-hidden="true"
+                          />
+                        </div>
                       </div>
 
                       <div className="portfolio-notch-desc-collapse">
