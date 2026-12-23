@@ -138,6 +138,16 @@
     padding: 48px 20px 20px;
   }
 
+  .hero-title {
+    font-size: 25px;
+    margin-bottom: 14px;
+  }
+
+  .hero-desc {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
   .hero-actions .btn-primary,
   .hero-actions .btn-secondary {
     width: 100%;
@@ -146,5 +156,5 @@
 
 
 
-  
+
 }
