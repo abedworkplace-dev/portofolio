@@ -267,7 +267,7 @@ function App() {
       status: "En cours de développement",
       description: "Développement Full Stack d'une boutique de montres avec une interface moderne, un back-office d'administration et une API REST connectée à une base de données MySQL pour la gestion des produits et des commandes.",
       stacks: ["React.js", "Redux", "CSS", "Axios", "Node.js", "Express.js", "MySQL"],
-      image: "/images/central-luxe.png",
+      image: "/images/central-luxe.webp",
       link: "https://centrale-luxe.vercel.app/"
     },
     {
@@ -280,7 +280,7 @@ function App() {
       status: "En production",
       description: "Conception et développement d'une plateforme web moderne avec une interface fluide, une architecture structurée et des fonctionnalités adaptées aux besoins des utilisateurs.",
       stacks: ["React.js", "Node.js", "Express.js", "MySQL"],
-      image: "/images/localia.png",
+      image: "/images/localia.webp",
       link: "#" // <-- Pense à mettre le vrai lien de Localia ici
     },
     {
@@ -293,7 +293,7 @@ function App() {
       status: "En production",
       description: "Plateforme web complète avec agenda dynamique des rassemblements, streaming des cultes et système de réservation en ligne.",
       stacks: ["HTML5", "CSS3", "JavaScript", "PHP"],
-      image: "/images/icc.png",
+      image: "/images/icc.webp",
       link: "https://iccoccitanie.com/"
     },
     {
@@ -306,7 +306,7 @@ function App() {
       status: "En ligne",
       description: "Site de référence pour un cabinet de conseil en influence et leadership stratégique auprès de décideurs internationaux.",
       stacks: ["HTML5", "CSS3", "JavaScript", "PHP"],
-      image: "/images/mediatique.png",
+      image: "/images/mediatique.webp",
       link: "https://limegreen-tapir-822899.hostingersite.com/"
     },
     {
@@ -319,7 +319,7 @@ function App() {
       status: "En production",
       description: "Portail institutionnel sécurisé pour un bureau d’achat et d’exportation de métaux précieux mettant en avant l'éthique et la traçabilité.",
       stacks: ["HTML5", "CSS3", "JavaScript", "PHP"],
-      image: "/images/onepiece.png",
+      image: "/images/onepiece.webp",
       link: "https://onepieceinvest.com/"
     }
   ];
@@ -802,7 +802,7 @@ function App() {
               <article className="service-card-clean">
                 <div className="service-media">
                   <img
-                    src="https://images.pexels.com/photos/16323581/pexels-photo-16323581.jpeg"
+                    src="/images/web.webp"
                     alt="Développement d'applications web"
                     loading="lazy"
                   />
@@ -839,7 +839,7 @@ function App() {
               <article className="service-card-clean">
                 <div className="service-media">
                   <img
-                    src="https://images.pexels.com/photos/10104938/pexels-photo-10104938.jpeg"
+                    src="/images/mobile.webp"
                     alt="Développement d'applications mobiles"
                     loading="lazy"
                   />
@@ -876,7 +876,7 @@ function App() {
               <article className="service-card-clean">
                 <div className="service-media">
                   <img
-                    src="https://images.pexels.com/photos/36747234/pexels-photo-36747234.jpeg"
+                    src="/images/ui.webp"
                     alt="Intégration UI/UX"
                     loading="lazy"
                   />
@@ -912,7 +912,7 @@ function App() {
               <article className="service-card-clean">
                 <div className="service-media">
                   <img
-                    src="https://images.pexels.com/photos/1148820/pexels-photo-1148820.jpeg?auto=compress&cs=tinysrgb&w=1600"
+                    src="/images/api.webp"
                     alt="API REST et architecture backend"
                     loading="lazy"
                   />
@@ -956,7 +956,7 @@ function App() {
               <div className="about-frame-box">
                 <div className="about-frame-inner">
                   <img
-                    src="/images/abed.png"
+                    src="/images/abed.webp"
                     alt="Kodjaou Abed-Négo"
                     className="about-frame-img"
                   />
@@ -1402,7 +1402,7 @@ function App() {
             {/* Colonne Gauche : Photo pleine hauteur collée aux bords */}
             <div className="contact-photo-pane">
               <img
-                src="https://images.pexels.com/photos/7709208/pexels-photo-7709208.jpeg"
+                src="/images/contact.webp"
                 alt="Échange et prise de contact"
                 className="contact-photo-img"
                 loading="lazy"
