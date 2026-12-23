@@ -124,7 +124,7 @@
     width: 95%;
   }
 
-  header nav {
+  /*header nav {
     padding: 12px 0;
   }
 
@@ -180,6 +180,114 @@
     justify-content: center;
     text-align: center;
     gap: 8px;
+  }
+*/
+
+
+
+  /* NAVBAR TRANSPARENTE SUR LE HERO */
+  header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: transparent;
+    border-bottom-color: transparent;
+  }
+
+  header.scrolled,
+  header.menu-open {
+    background: #ffffff;
+    border-bottom-color: rgba(16, 16, 16, 0.08);
+    box-shadow: 0 8px 24px rgba(16, 16, 16, 0.07);
+  }
+
+  header.menu-open {
+    transition: none;
+  }
+
+  header nav {
+    padding: 12px 0;
+  }
+
+  header nav .logo-img {
+    height: 40px;
+  }
+
+  header:not(.scrolled):not(.menu-open) nav .logo-dark {
+    display: none;
+  }
+
+  header:not(.scrolled):not(.menu-open) nav .logo-white {
+    display: block;
+  }
+
+  header:not(.scrolled):not(.menu-open) .btn-burger .i {
+    color: #ffffff;
+  }
+
+  /* HERO 100% LARGEUR */
+  .hero {
+    width: 100%;
+    margin: 0;
+    padding: 108px 20px 38px;
+    border-radius: 0;
+    justify-content: center;
+  }
+
+  .hero-title {
+    font-size: 38px;
+    margin-bottom: 14px;
+    text-align: center;
+  }
+
+  .hero-desc {
+    font-size: 22px;
+    line-height: 32px;
+    text-align: center;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .hero-actions .btn-primary,
+  .hero-actions .btn-secondary {
+    width: 100%;
+    padding: 13px 18px;
+    font-size: 15px;
+  }
+
+  .hero-features {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 26px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255, 255, 255, 0.14);
+  }
+
+  .hero-feature-item {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .hero-feature-icon {
+    font-size: 26px;
+  }
+
+  .hero-feature-text h4 {
+    font-size: 16px;
+  }
+
+  .hero-feature-text p {
+    font-size: 13.5px;
   }
 
   

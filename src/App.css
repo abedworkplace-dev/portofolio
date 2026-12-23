@@ -73,6 +73,10 @@ header nav .logo-img {
   transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
+header nav .logo-white {
+  display: none;
+}
+
 header nav .links ul {
   list-style: none;
   display: flex;

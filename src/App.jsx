@@ -515,7 +515,7 @@ function App() {
         </div>
       )*/}
 
-      <header className={isScrolled ? 'scrolled' : ''}>
+      <header className={`${isScrolled ? 'scrolled' : ''} ${menuOpen ? 'menu-open' : ''}`.trim()}>
         <div className="container">
           <nav>
             {/* Logo image */}
@@ -531,7 +531,12 @@ function App() {
               <img
                 src="/images/logo.png"
                 alt="Logo Abed"
-                className="logo-img"
+                className="logo-img logo-dark"
+              />
+              <img
+                src="/images/logo-white.png"
+                alt="Logo Abed"
+                className="logo-img logo-white"
               />
             </a>
 
@@ -596,15 +601,15 @@ function App() {
                 <li><a href="#services" onClick={(e) => handleMenuClick(e, link1)}>Services</a></li>
                 <li><a href="#about" onClick={(e) => handleMenuClick(e, link2)}>À propos</a></li>
                 <li>
-                    <a
-                      href="#parcours"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        document.getElementById("parcours")?.scrollIntoView({ behavior: "smooth" });
-                      }}
-                    >
-                      Parcours
-                    </a>
+                  <a
+                    href="#parcours"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      document.getElementById("parcours")?.scrollIntoView({ behavior: "smooth" });
+                    }}
+                  >
+                    Parcours
+                  </a>
                 </li>
                 <li><a href="#portfolio" onClick={(e) => handleMenuClick(e, link3)}>Portfolio</a></li>
                 <li><a href="#contact" onClick={(e) => handleMenuClick(e, link5)}>Contact</a></li>
